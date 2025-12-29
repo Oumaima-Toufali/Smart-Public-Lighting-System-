@@ -204,7 +204,6 @@ Example (1 lamp):
 * Traditional: **43.8 kWh/year**
 * Smart ECO: **12.3 kWh/year**
 * Savings: **≈ 72%**
-
 ---
 
 ## 🐛 Troubleshooting
@@ -229,7 +228,6 @@ MIT License © 2025 **Oumaima Toufali**
 🏫 ENSAO – Mohammed First University, Morocco
 
 * GitHub: [https://github.com/Oumaima-Toufali](https://github.com/Oumaima-Toufali)
-* Email: [oumaima.toufali@etu.uae.ac.ma](mailto:oumaima.toufali@etu.uae.ac.ma)
 
 ---
 
